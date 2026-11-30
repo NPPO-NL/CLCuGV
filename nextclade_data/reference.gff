@@ -1,0 +1,9 @@
+##gff-version 3
+##sequence-region	AF155064	1	2764
+AF155064	GenBank	region	1	2764	.	+	.	ID=AF155064:1..2764;Name=Cotton leaf curl Gezira virus
+AF155064	GenBank	CDS	163	531	.	+	0	Name=AV2;gbkey=Prot;protein_id=AAF97436.1;product=AV2;ID=id-AV2:163..531
+AF155064	GenBank	CDS	323	1099	.	+	0	Name=AV1;gbkey=Prot;protein_id=AAD38192.2;product=coat protein;ID=id-AV1:323..1099
+AF155064	GenBank	CDS	1096	1497	.	-	0	Name=AC3;gbkey=Prot;protein_id=AAF97437.1;product=AC3;ID=id-AC3:1096..1497
+AF155064	GenBank	CDS	1241	1645	.	-	0	Name=AC2;gbkey=Prot;protein_id=AAF97438.1;product=AC2;ID=id-AC2:1241..1645
+AF155064	GenBank	CDS	1545	2633	.	-	0	Name=AC1;gbkey=Prot;protein_id=AAF97439.1;product=Rep;ID=id-AC1:1545..2633
+AF155064	GenBank	CDS	2183	2476	.	-	0	Name=AC4;gbkey=Prot;protein_id=AAF97440.1;product=AC4;ID=id-AC4:2183..2476

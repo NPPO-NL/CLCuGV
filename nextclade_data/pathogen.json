@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "3.0.0",
+  "files": {
+    "reference": "reference.fasta",
+    "pathogenJson": "pathogen.json",
+    "genomeAnnotation": "reference.gff",
+    "treeJson": "CLCuGV_20261001.json"
+  },
+  "attributes": {
+    "name": "Cotton leaf curl Gezira virus",
+    "reference name": "Cotton leaf curl Gezira virus",
+    "reference accession": "AF155064"
+  },
+  "qc": {
+    "schemaVersion": "1.2.0",
+    "missingData": {
+      "enabled": true,
+      "missingDataThreshold": 1,
+      "scoreBias": 1,
+      "scoreWeight": 100
+    },
+    "snpClusters": {
+      "enabled": true,
+      "windowSize": 100,
+      "clusterCutOff": 6,
+      "scoreWeight": 50
+    },
+    "mixedSites": {
+      "enabled": true,
+      "mixedSitesThreshold": 1,
+      "scoreWeight": 50
+    },
+    "frameShifts": {
+      "enabled": true,
+      "scoreWeight": 100
+    },
+    "stopCodons": {
+      "enabled": true,
+      "scoreWeight": 100
+    }
+  }
+}

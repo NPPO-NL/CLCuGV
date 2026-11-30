@@ -1,0 +1,88 @@
+{
+  "title": "Cotton leaf curl Gezira virus (CLCuGV)",
+  "maintainers": [
+    {
+      "name": "Pier P.M. de Koning",
+      "url": "https://english.nvwa.nl/topics/national-plant-protection-organization-nppo"
+    }
+  ],
+  "display_defaults": {
+    "map_triplicate": true,
+    "color_by": "country",
+    "transmission_lines": true,
+    "geo_resolution": "country"
+  },
+  "colorings": [
+    {
+      "key": "confidence",
+      "title": "Confidence",
+      "type": "continuous"
+    },
+    {
+      "key": "country",
+      "title": "Country",
+      "type": "categorical"
+    },
+    {
+      "key": "genotype",
+      "title": "Genotype",
+      "type": "categorical"
+    },
+    {
+      "key": "num_date",
+      "title": "Sampling date",
+      "type": "continuous"
+    },
+    {
+      "key": "host",
+      "title": "Host",
+      "type": "categorical"
+    },
+    {
+      "key": "host_family",
+      "title": "Host family",
+      "type": "categorical"
+    },
+    {
+      "key": "sampled",
+      "title": "Plant tissue sampled",
+      "type": "categorical"
+    },
+    {
+      "key": "isolate",
+      "title": "Isolate",
+      "type": "categorical"
+    },
+    {
+      "key": "cultivar",
+      "title": "Cultivar",
+      "type": "categorical"
+    },
+    {
+      "key": "region",
+      "title": "Region",
+      "type": "categorical"
+    }
+  ],
+  "geo_resolutions": [
+    "region",
+    "country"
+  ],
+  "panels": [
+    "tree",
+    "map",
+    "entropy",
+    "frequencies"
+  ],
+  "filters": [
+    "region",
+    "country",
+    "host",
+    "host_family",
+    "sampled",
+    "isolate",
+    "cultivar",
+    "subsample"
+  ]
+}
+
